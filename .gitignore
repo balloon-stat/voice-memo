@@ -1,0 +1,13 @@
+# ビルドの途中生成物
+build/
+.gradle/
+
+# 生成されたAPKと署名補助ファイル（ソースから再生成できる）
+*.apk
+*.apk.idsig
+
+# 署名用の鍵（プロジェクト直下に残すが、Gitには入れない）
+debug.keystore
+
+# 環境ごとの設定
+local.properties
