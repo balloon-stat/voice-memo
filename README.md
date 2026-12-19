@@ -80,7 +80,6 @@ zipalign / apksigner）で直接APKを組み立てるスクリプトも含んで
 voice-memo-android/
 ├── README.md
 ├── LICENSE                   MITライセンス
-├── PLAN.md                   開発の段階と現在の状態
 ├── build.sh                  Gradleを使わないビルド用スクリプト
 ├── settings.gradle.kts       Gradle設定
 ├── build.gradle.kts
@@ -112,8 +111,7 @@ voice-memo-android/
 ## 状態
 
 試作として一区切りし、休止中です。録音から送信、文字起こし・要約、
-結果の保存までの一巡は実機で確認済みです。今後の候補は
-[PLAN.md](PLAN.md) に記録しています。
+結果の保存までの一巡は実機で確認済みです。
 
 ## ライセンス
 
