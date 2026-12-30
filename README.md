@@ -116,3 +116,5 @@ voice-memo-android/
 ## ライセンス
 
 [MITライセンス](LICENSE)です。
+
+Museと一緒に開発しました。
